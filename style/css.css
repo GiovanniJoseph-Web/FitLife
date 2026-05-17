@@ -1,0 +1,239 @@
+:root {
+  --bg-dark: #1a1a1a;
+  --neon-green: #39ff14;
+  --card-dark: #242424; 
+  --text-muted: #a0a0a0; 
+}
+
+body {
+  font-family: "Cairo", "Poppins", sans-serif;
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.fw-black {
+  font-weight: 900;
+}
+.text-neon {
+  color: var(--neon-green) !important;
+}
+.text-light-muted {
+  color: var(--text-muted);
+}
+.bg-dark-custom {
+  background-color: #111111 !important;
+}
+
+@media (min-width: 992px) {
+  .text-right-lg {
+    text-align: right !important;
+  }
+  .text-left-lg {
+    text-align: left !important;
+  }
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--neon-green);
+}
+
+.btn-neon {
+  background-color: var(--neon-green);
+  color: #000000 !important;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.btn-neon:hover {
+  background-color: #2ecc12;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(57, 255, 20, 0.4);
+}
+.btn-outline-white {
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.btn-outline-white:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+.nav-link.active,
+.nav-link:hover {
+  color: var(--neon-green) !important;
+}
+
+/* -----------------------------------------------------------
+    Hero Section
+----------------------------------------------------------- */
+.hero-section {
+  min-height: calc(100vh - 72px);
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+}
+.hero-image-box img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* -----------------------------------------------------------
+   Features
+----------------------------------------------------------- */
+.feature-card {
+  background-color: var(--card-dark);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--neon-green);
+}
+
+/* -----------------------------------------------------------
+   قسم التقييمات
+----------------------------------------------------------- */
+.testimonial-card {
+  background-color: var(--card-dark);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.stars-wrapper i {
+  font-size: 0.95rem;
+  margin: 0 2px;
+}
+.italic-text {
+  font-style: italic;
+}
+
+/* -----------------------------------------------------------
+    Footer
+----------------------------------------------------------- */
+.footer-section {
+  background-color: #111111;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center; 
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--card-dark);
+  color: #ffffff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: var(--neon-green);
+  color: #000000 !important;
+  transform: translateY(-3px);
+}
+
+/* =================================================**********
+   Light Mode
+================================================*********** */
+
+
+[data-theme="light"] {
+  --bg-dark: #f4f6f9;
+  --card-dark: #ffffff;
+  --text-muted: #555555;
+}
+
+[data-theme="light"] body {
+  color: #111111;
+}
+
+[data-theme="light"] .navbar {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05) !important;
+}
+
+[data-theme="light"] .nav-link {
+  color: #333333 !important;
+}
+
+[data-theme="light"] .nav-link.active,
+[data-theme="light"] .nav-link:hover {
+  color: #2ecc12 !important;
+}
+
+[data-theme="light"] #theme-toggle {
+  color: #111111 !important;
+}
+
+[data-theme="light"] .section-title .text-white,
+[data-theme="light"] .fw-black.text-white,
+[data-theme="light"] .feature-card h5,
+[data-theme="light"] .testimonial-card h6 {
+  color: #111111 !important;
+}
+
+[data-theme="light"] .btn-outline-white {
+  border-color: #111111;
+  color: #111111 !important;
+}
+[data-theme="light"] .btn-outline-white:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* =================================================**********
+   Scroll to Top
+================================================*********** */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  background-color: #6c757d;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: var(
+    --neon-green
+  );
+
+  color: #000000 !important;
+  transform: translateY(-3px);
+}
+
+.scroll-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+[data-theme="light"] .scroll-top-btn {
+  background-color: #495057;
+}

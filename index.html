@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/bootstrap.min.css" />
+    <link rel="stylesheet" href="style/all.min.css" />
+    <link rel="stylesheet" href="style/css.css" />
+    <title>FitLife</title>
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark-custom py-3 sticky-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-3 text-white brand-logo" href="#"
+          >FitLife</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <div
+            class="ms-auto d-flex flex-column flex-lg-row align-items-center gap-2"
+          >
+            <a href="#home" class="nav-link px-3 active">الرئيسية</a>
+            <a href="#features" class="nav-link px-3">المميزات</a>
+            <a href="#testimonials" class="nav-link px-3">التقييمات</a>
+            <a href="#footer" class="nav-link px-3 me-lg-3">تواصل معنا</a>
+            <button
+              id="theme-toggle"
+              class="btn text-white me-2 fs-5"
+              aria-label="Toggle Theme"
+            >
+              <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="#" class="btn btn-neon px-4 fw-bold">حمل التطبيق الآن</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div
+          class="row align-items-center g-5 text-center text-lg-start flex-row-reverse"
+        >
+          <div class="col-lg-6">
+            <div class="hero-image-box shadow-lg rounded-4 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800"
+                class="img-fluid"
+                alt="FitLife Gym Training"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6 text-right-lg">
+            <h1 class="display-4 fw-black text-white mb-3 leading-tight">
+              حقوق حلمك وأبدأ <br />رحلة اللياقة مع
+              <span class="text-neon">FitLife</span>
+            </h1>
+            <p class="lead text-light-muted mb-4">
+              التطبيق الأول عربياً لتتبع التمارين وتصميم أنظمة غذائية مخصصة لك.
+            </p>
+            <div
+              class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3"
+            >
+              <a
+                href="#"
+                class="btn btn-neon btn-lg px-4 py-3 fw-bold shadow-sm"
+                >حمل التطبيق الآن</a
+              >
+              <a
+                href="#features"
+                class="btn btn-outline-white btn-lg px-4 py-3 fw-bold"
+                >اكتشف المميزات</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="features" class="features-section py-5">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5"> المميزات</h2>
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <div class="feature-card p-4 text-center h-100">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fa-solid fa-dumbbell fa-2x text-neon"></i>
+                        </div>
+                        <h5 class="fw-bold text-white mb-2 fs-4">خطط تدريبية مخصصة</h5>
+                        <p class="text-light-muted small mb-0">خطط تدريبية مخصصة ومصممة بدقة لتناسب أهدافك الرياضية الشخصية.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card p-4 text-center h-100">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fa-solid fa-apple-whole fa-2x text-neon"></i>
+                        </div>
+                        <h5 class="fw-bold text-white mb-2 fs-4">متابعة السعرات الحرارية</h5>
+                        <p class="text-light-muted small mb-0">متابعة دقيقة وفورية للسعرات الحرارية وأنظمة غذائية مخصصة لك.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card p-4 text-center h-100">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fa-solid fa-users fa-2x text-neon"></i>
+                        </div>
+                        <h5 class="fw-bold text-white mb-2 fs-4">مجتمع رياضي متكامل</h5>
+                        <p class="text-light-muted small mb-0">مجتمع رياضي متكامل لتبادل الخبرات، النصائح، والتشجيع المستمر.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">
+           التقييمات
+        </h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="testimonial-card p-4 text-center">
+              <div class="user-meta mb-3">
+                <div class="avatar-wrapper mb-2">
+                  <i class="fa-solid fa-user-circle fa-3x text-white"></i>
+                </div>
+                <h6 class="fw-bold text-white mb-1">أحمد</h6>
+              </div>
+              <div class="stars-wrapper mb-3 text-neon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-light-muted italic-text mb-0">
+                "تطبيق ممتاز ساعدني في خسارة 10 كيلو في شهرين!"
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="testimonial-card p-4 text-center">
+              <div class="user-meta mb-3">
+                <div class="avatar-wrapper mb-2">
+                  <i class="fa-solid fa-user-circle fa-3x text-white"></i>
+                </div>
+                <h6 class="fw-bold text-white mb-1">سارة</h6>
+              </div>
+              <div class="stars-wrapper mb-3 text-neon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-light-muted italic-text mb-0">
+                "أفضل نظام غذائي مشيت عليه بدون حرمان."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="footer-section pt-5 pb-4">
+      <div class="container">
+        <div
+          class="row g-4 align-items-center justify-content-center text-center"
+        >
+          <div class="col-12 mb-2">
+            <p class="small text-light-muted mb-0">
+              © جميع الحقوق محفوظة لتطبيق FitLife 2026
+            </p>
+          </div>
+
+          <div class="col-12">
+            <div class="d-flex justify-content-center gap-3 social-links">
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button id="scroll-to-top" class="scroll-top-btn" aria-label="Back to Top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/javascript.js"></script>
+  </body>
+</html>
